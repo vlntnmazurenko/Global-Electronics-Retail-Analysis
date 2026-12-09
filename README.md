@@ -1,6 +1,9 @@
-# Global Electronics Retailer: Sales Performance Analysis (2016 – Feb 2021)
+# Global Electronics Retailer: Sales Performance Analysis (Jan 2016 – Feb 2021)
 ## Client Background
 Global Electronics Retailer is a chain of consumer electronics and home appliance stores with 66 physical stores in 8 countries (the US, UK, Germany, Canada, Australia, Italy, the Netherlands and France) and an online channel. Between January 2016 and February 2021 the company generated $55.76M in revenue ($32.66M gross profit) from 26.3K orders placed by 11.9K customers. The available data covers sales, products, stores, customers and exchange rates.
+
+The SQL queries used to inspect the data for this analysis can be found [here](https://github.com/vlntnmazurenko/Global-Electronics-Retail-Analysis/blob/main/Electronics_Retail_EDA_SQL.sql).  
+Targeted SQL queries regarding various business questions can be found [here](https://github.com/vlntnmazurenko/Global-Electronics-Retail-Analysis/blob/main/Electronics_Retail_SQL_Analysis.sql).
 
 An in-depth analysis was conducted in Power BI to understand what drove the company's growth, why revenue fell in 2020 and where performance can be improved. The insights and recommendations are meant for cross-functional teams (management, sales, marketing, CRM, category management, retail and finance). They focus on the following areas:
 ## Northstar Metrics
