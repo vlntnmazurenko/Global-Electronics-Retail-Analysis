@@ -55,6 +55,8 @@ The model is a star schema: the sales fact table (62,884 order lines) is connect
    - The decline hit every country (from −32% in France to −57% in Italy), both channels (offline −50%, online −47%) and every product category.
 3. No recovery at the start of 2021
    - Revenue for January 1 – February 20, 2021 is $1.04M vs. $3.49M for the same period of 2020 (−70%).
+
+The decline deepened month after month instead of hitting once, which may point to a gradual loss of demand rather than a one-off disruption. The data does not show the cause (the timing coincides with the start of the pandemic, but this is only a hypothesis), so it is worth breaking the decline down into new customers, repeat purchases and order frequency.
 ### Average Order Value
 1. AOV declined before the pandemic
    - AOV fell 17% from $2,425 (2016) to $2,011 (2019) while units per order stayed at ~7.5, so the average price per unit dropped from $319 to $267.
@@ -64,6 +66,7 @@ The model is a star schema: the sales fact table (62,884 order lines) is connect
 3. Margin is not a problem
    - Gross margin moved only from 59.1% to 58.6%, because categories have similar margins (57–61%).
 
+AOV did not cause the 2020 drop, but its long-term decline deserves attention: if customers keep moving to lower-priced items, more orders are needed to keep revenue at the same level. It is worth checking the average price per unit by category and country to confirm that the product mix explains the change (discounts are not reflected in the data, so they cannot be ruled out).
 ### New vs. Existing Customers
 | Year | New Customers | Existing Customers | Revenue from New Customers ($M) | Revenue from Existing Customers ($M) | Existing Customer Revenue Share (%) |
 |------|---------------|-------------------|--------------------------------|--------------------------------------|-------------------------------------|
@@ -80,6 +83,7 @@ The model is a star schema: the sales fact table (62,884 order lines) is connect
    - The share of existing customers in revenue grew from 19% in 2017 to 77% in 2020 and 87% in early 2021.
    - Only 67 new customers came in the first 7 weeks of 2021 (~39 per month vs. ~236 in 2019).
 
+The existing base proved resilient, but relying on it for 77–87% of revenue may signal a risk: without new customers the base will gradually shrink and revenue will follow. It is worth investigating what changed in acquisition (channels, marketing spend, store traffic) and how many 2019 customers did not return in 2020, to see whether reactivation can offset the missing new customers.
 ### Regional Results
 | Country | Revenue ($M) | Revenue Share (%) | Gross Profit ($M) | Orders | Customers | AOV ($) | Revenue per Customer ($) |
 |---------|--------------|------------------|-------------------|--------|-----------|---------|--------------------------|
@@ -100,6 +104,7 @@ The model is a star schema: the sales fact table (62,884 order lines) is connect
 <img width="700" alt="image" src="https://github.com/user-attachments/assets/adb8d190-0143-4514-a1cd-ae830a74c20f" />
 </p>
 
+Dependence on a single market makes the whole company sensitive to US demand. The UK and Germany combine a sizeable customer base with the next-largest revenue shares, so they may be the most realistic diversification markets.
 ### Store Performance
 | Country | Active Stores | Avg. Store Size (m²) | Revenue ($) | Revenue per m² ($) |
 |---------|--------------|---------------------|-------------|-------------------|
@@ -118,6 +123,7 @@ The model is a star schema: the sales fact table (62,884 order lines) is connect
    - Overall, larger stores generate more revenue, but the relationship is moderate (correlation ~0.6): stores of the same size in the US bring much more than in Australia.
 <img width="1312" height="252" alt="image" src="https://github.com/user-attachments/assets/78696658-ad45-4f87-9eec-026f2193faaa" />
 
+Size does not guarantee revenue, which may indicate that location, local demand and store age matter at least as much. It is worth investigating revenue per m² including rent and the opening date of each store. It is also worth clarifying why 9 stores have no sales at all: if they are closed or missing from the data, the picture of the network changes.
 ### Products and Channels
 | Product Subcategory | Revenue Share (%) | Gross Margin (%) |
 |-----------------|------------------|------------------|
@@ -132,6 +138,7 @@ The model is a star schema: the sales fact table (62,884 order lines) is connect
 2. The largest subcategory has a below-average margin
    - Desktops bring 17.8% of revenue ($9.91M) with a 56.8% margin vs. the 58.6% average.
 
+Desktops are both the largest category and one with a below-average margin, so even a small improvement in supplier terms could visibly affect profit. 
 ### Customer Insights
 | Country | Under 25 | 25–34 | 35–44 | 45–54 | 55–64 | 65–74 | 75+ |
 |---------|----------|-------|-------|-------|-------|-------|-----|
@@ -153,6 +160,7 @@ The model is a star schema: the sales fact table (62,884 order lines) is connect
 <img width="437" height="282" alt="image" src="https://github.com/user-attachments/assets/a741f920-c0db-40dc-8e6d-c8a2315e36c2" />
 </p>
 
+Because gender and age do not differentiate customer behavior, demographic targeting is unlikely to add much; behavioral segmentation (recency, frequency, order value) is worth testing instead.
 ## Recommendations
 Based on the uncovered insights, here are actionable items that the company can take away from this analysis.
 | Area | Recommendation | Supporting Data |
